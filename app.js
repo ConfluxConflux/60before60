@@ -2064,7 +2064,7 @@
       if (!task) {
         slideEl.innerHTML = i >= TOTAL
           ? slideHTML({ kicker: 'SIXTY OF SIXTY', icon: 'cake', title: 'You earned it', subhead: 'Happy 60th birthday, Dad!' })
-            + `<p>Every single thing, checked off. Welcome to sixty.</p>`
+            + `<p>Every single thing, checked off. Welcome to sixty.</p><p class="signoff">Happy birthday,<br>❤️ Jacob and Claude</p>`
           : slideHTML({ kicker: `THING #${i + 1}`, icon: 'lock', title: 'Coming soon', subhead: 'This thing is still being cooked' })
             + `<p>You've checked off ${i} of ${TOTAL}. Check back soon for the next one.</p>`;
         return;

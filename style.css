@@ -554,6 +554,8 @@ body {
 .reflex.wait { background: var(--red); color: #fff; }
 .reflex.go { background: #2e9d4f; color: #fff; }
 
+.signoff { font: italic 500 22px/1.5 Georgia, serif !important; margin-top: 22px !important; }
+
 /* Completion stamp */
 .stamp {
   position: fixed;
