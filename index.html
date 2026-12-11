@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>60 Things Before Turning 60</title>
+<meta name="description" content="60 things before turning 60. The Web Site For Your Birth Day!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="#top">
+      <span class="logo-main">60 things before turning 60</span>
+      <span class="logo-tag">The Web Site For Your Birth Day!</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#checklist">Checklist <span class="caret">▾</span></a>
+      <a href="#rules">The Rules</a>
+      <a href="#checklist">Progress</a>
+      <a href="#rules">Custom Cake (VCS)</a>
+      <a href="#checklist">Rewards</a>
+      <span class="phone">1-800-SIXTY-60</span>
+    </nav>
+    <a class="nav-btn" href="#top" id="navStart">START MY CHECKLIST</a>
+  </div>
+</header>
+
+<div class="banner">We're now <b>celebrating</b> a 60th birthday in multiple cities. Join us!</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="card" id="card">
+      <div class="progress" id="progress"></div>
+      <div class="slide" id="slide"></div>
+    </div>
+  </section>
+
+  <section class="feature" id="rules">
+    <div class="feature-art" aria-hidden="true">
+      <div class="box">
+        <div class="box-flap"></div>
+        <div class="box-label">60before60<small>FOR DAD</small></div>
+      </div>
+    </div>
+    <div class="feature-text">
+      <h2>THE RULES</h2>
+      <p>Birthdays should be made to order, not one size fits all. Learn Morse code? Learned. Shower in an airport? Brace yourself. Beat a computer at a board game it invented? We've got you covered.</p>
+      <p>The list reveals itself one thing at a time. Each thing comes with a task, and you have to finish the task to check it off and unlock the next one. There are sixty of them, and the clock is ticking.</p>
+      <p class="fine">Progress is saved on this device, so you can come back any time.</p>
+    </div>
+  </section>
+
+  <section class="checklist-section" id="checklist">
+    <h2>THE CHECKLIST</h2>
+    <p class="sub"><span id="doneCount">0</span> of 60 complete</p>
+    <ol class="checklist" id="checklistEl"></ol>
+  </section>
+</main>
+
+<footer class="footer">
+  <div>© 2026 60before60.com · Happy 60th birthday Dad! · Made with Claude Code</div>
+  <button class="linkish" id="resetBtn" type="button">Start over</button>
+</footer>
+
+<script src="game232.js"></script>
+<script src="candyman.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
