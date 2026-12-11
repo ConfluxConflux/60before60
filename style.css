@@ -752,7 +752,8 @@ body {
 @media (max-width: 600px) {
   .logo-main { font-size: 19px; }
   .logo-tag { font-size: 11px; }
-  .nav-btn { font-size: 10px; padding: 6px 7px; }
+  .nav-btn { display: none; }
+  .kicker { letter-spacing: 1.5px; font-size: 13px; }
   .banner { font-size: 17px; padding: 16px 12px; }
   .hero { padding: 60px 10px; min-height: 0; }
   .card { padding: 36px 16px 28px; }

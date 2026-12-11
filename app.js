@@ -1333,6 +1333,7 @@
     },
     {
       title: 'Read the Newspaper on the Toilet',
+      by: 'jacob',
       subhead: 'The traditional way',
       icon: 'paper',
       render: honorTask({
@@ -1757,6 +1758,7 @@
     },
     {
       title: 'Name Six Canadian Provinces',
+      by: 'jacob',
       subhead: 'Bring A Stupid Map Or Quit',
       icon: 'txt:CAN',
       render: answerTask({
@@ -1918,6 +1920,7 @@
     },
     {
       title: 'Compliment Everyone in the Family',
+      by: 'jacob',
       subhead: 'Every. Single. One.',
       icon: 'star',
       render: honorTask({
@@ -1929,6 +1932,7 @@
     },
     {
       title: 'Create a Crachel Moment',
+      by: 'jacob',
       subhead: 'Mom required',
       icon: 'txt:♥',
       render: answerTask({
@@ -2070,13 +2074,13 @@
         return;
       }
       if (i === CLAUDE_FROM && !state.sawClaudeNote) {
-        slideEl.innerHTML = slideHTML({ kicker: 'A NOTE FROM THE MANAGEMENT', icon: 'robot', title: 'Everything from here on is Claude-generated', subhead: 'Jacob wrote twenty. An AI wrote forty.' })
-          + `<p>Things #1–20 were written by Jacob. Things #21–60 were dreamed up by Claude, an AI, then test-solved by Jacob, who made a few tweaks. Complaints about any of them may be directed to Claude, who will apologize profusely.</p>
+        slideEl.innerHTML = slideHTML({ kicker: 'A NOTE FROM THE MANAGEMENT', icon: 'robot', title: 'Most of what follows is Claude-generated', subhead: 'Jacob wrote 24. An AI wrote 36.' })
+          + `<p>Things #1–20 were written by Jacob. From here on, anything marked “Claude-generated, human-reviewed” was dreamed up by Claude, an AI, then test-solved by Jacob, who made a few tweaks. The rest are Jacob’s. Complaints about any of them may be directed to Claude, who will apologize profusely.</p>
             <button class="btn" type="button" id="claudeGo">Bring on #21</button>`;
         document.getElementById('claudeGo').onclick = () => { state.sawClaudeNote = true; save(); showTask(true); };
         return;
       }
-      const byClaude = i >= CLAUDE_FROM ? ' · CLAUDE-GENERATED' : '';
+      const byClaude = i >= CLAUDE_FROM && task.by !== 'jacob' ? ' · CLAUDE-GENERATED, HUMAN-REVIEWED' : '';
       slideEl.innerHTML = slideHTML({ kicker: `THING #${i + 1} OF ${TOTAL}${byClaude}`, icon: task.icon, title: task.title, subhead: task.subhead })
         + `<div class="task-box"></div>`;
       let finished = false;
